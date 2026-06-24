@@ -32,7 +32,7 @@ A beautiful, dark-themed Java Swing desktop application that allows teachers to 
 ## 📁 Project Structure
 
 ```
-GUI_based/
+Student_Grade_Tracker/
 ├── README.md
 └── src/
     └── main/
