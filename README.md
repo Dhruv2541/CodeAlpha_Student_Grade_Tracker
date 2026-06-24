@@ -62,7 +62,7 @@ Student_Grade_Tracker/
 
 ## 🚀 How to Compile & Run
 
-Open your terminal in the **`GUI_based`** directory (the folder containing this README).
+Open your terminal in the **`Student_Grade_Tracker`** directory (the folder containing this README).
 
 ### 1. Compile
 
